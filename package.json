@@ -1,0 +1,8 @@
+{
+  "name": "automated-spreadsheet-dashboard",
+  "private": true,
+  "description": "Google Sheets add-on script that uses Claude to turn a messy sheet into a clean dashboard",
+  "scripts": {
+    "test": "node tests/run.js && node tests/smoke.js"
+  }
+}
