@@ -1,0 +1,19 @@
+Q1-Q2 Sales Export,,,,,,,
+Prepared by: regional ops (draft),,,,,,,
+,,,,,,,
+ order id ,Order Date,REGION,sales_rep,Product Category,Amount (SAR),Discount,Paid?
+1001,05/01/2026,Riyadh,Ahmed,Software,"SAR 12,500.00",5%,yes
+1002,2026-01-09,riyadh ,Sara,Services,"8,200",0%,Yes
+1003,17/01/2026,Jeddah,Omar,Hardware,4300,10%,no
+,,,,,,,
+1004,02/02/2026,JEDDAH,Ahmed,software,"15,000.5",,Y
+1005,14 Feb 2026,Dammam,Lina,Services,(500),0%,N
+1005,14 Feb 2026,Dammam,Lina,Services,(500),0%,N
+1006,3/3/2026,Riyadh,Sara,Hardware,n/a,7.5%,yes
+ order id ,Order Date,REGION,sales_rep,Product Category,Amount (SAR),Discount,Paid?
+1007,21/03/2026,Dammam,Omar,Software,"22,000",12%,yes
+1008,Apr 2 2026,Riyadh,Lina,Services,"6,750",0%,no
+1009,15/04/2026,Jeddah,Sara,Hardware,"3,900 ",5%,TRUE
+1010,28/05/2026,Riyadh,Ahmed,Software,"١٨٬٥٠٠",3%,yes
+1011,09/06/2026,Dammam,Omar,services,"9,100",0%,no
+Total,,,,,"99,950",,
